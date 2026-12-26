@@ -1,5 +1,4 @@
 identificacion,Arkansas,fecha,area,Connecticut,dAdt_MSH_h,prob_M_6h,prob_X_6h,prediccion,pred_Tau_UTC,bengala_real,Tau_real_UTC,error_min,acierto
-AR4549,50,20-11-2026,460,1.723,0.0,20,2,Alerta leve - posible C fuerte,2026-11-20T09:00Z,,,,VIVO_JSOC_PIXEL_NOAA
 AR4549,50,20-11-2026,460,1.723,0.0,20,2,Alerta leve - posible C fuerte,2026-11-20T17:44Z,,,,VIVO_JSOC_PIXEL_NOAA
 AR4549,50,20-11-2026,460,1.723,0.0,20,2,Alerta leve - posible C fuerte,2026-11-20T23:51Z,,,,VIVO_JSOC_PIXEL_NOAA
 AR4549,50,21-11-2026,460,1.723,0.0,20,2,Alerta leve - posible C fuerte,2026-11-21T06:34Z,,,,VIVO_JSOC_PIXEL_NOAA
@@ -99,3 +98,4 @@ AR4549,50,25-12-2026,460,1.723,0.0,20,2,Alerta leve - posible C fuerte,2026-12-2
 AR4549,50,25-12-2026,460,1.723,0.0,20,2,Alerta leve - posible C fuerte,2026-12-25T22:06Z,,,,VIVO_JSOC_PIXEL_NOAA
 AR4549,50,26-12-2026,460,1.723,0.0,20,2,Alerta leve - posible C fuerte,2026-12-26T02:32Z,,,,VIVO_JSOC_PIXEL_NOAA
 AR4549,50,26-12-2026,460,1.723,0.0,20,2,Alerta leve - posible C fuerte,2026-12-26T09:36Z,,,,VIVO_JSOC_PIXEL_NOAA
+AR4549,50,26-12-2026,460,1.723,0.0,20,2,Alerta leve - posible C fuerte,2026-12-26T16:07Z,,,,VIVO_JSOC_PIXEL_NOAA
